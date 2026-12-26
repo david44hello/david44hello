@@ -3,6 +3,7 @@
 - **Papers Compendium:** [mathpreprints.org/u/davegoel/](https://mathpreprints.org/u/davegoel/)
 - **Lean Blog:** [mathpreprints.org/u/davegoel/lean/](https://mathpreprints.org/u/davegoel/lean/) ([RSS Feed](https://mathpreprints.org/u/davegoel/lean/feed.xml))
 - **ORCID:** [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943)
+- **Google Scholar:** https://scholar.google.com/citations?user=9O2t-MoAAAAJ
 
 ## About these repositories
 
